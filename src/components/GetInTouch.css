@@ -1,0 +1,189 @@
+.get-in-touch-section {
+  padding: 8rem 2rem 6rem;
+  background: linear-gradient(180deg, #000000 0%, #0a0a0a 50%, #000000 100%);
+  border-top: 2px solid rgba(0, 102, 204, 0.1);
+  text-align: center;
+  position: relative;
+}
+
+.get-in-touch-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 400px;
+  height: 200px;
+  background: radial-gradient(circle, rgba(0, 102, 204, 0.15) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.get-in-touch-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3.5rem;
+  position: relative;
+  z-index: 2;
+}
+
+.get-in-touch-btn {
+  background: linear-gradient(135deg, #0066cc 0%, #0052a3 100%);
+  color: #ffffff;
+  border: 2px solid #0066cc;
+  padding: 1.5rem 4.5rem;
+  font-size: 1.2rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  box-shadow: 0 15px 40px rgba(0, 102, 204, 0.25);
+  text-transform: uppercase;
+  position: relative;
+  overflow: hidden;
+}
+
+.get-in-touch-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transition: left 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  z-index: 0;
+}
+
+.get-in-touch-btn::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 0;
+  height: 0;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  transition: width 0.6s, height 0.6s;
+  z-index: 0;
+}
+
+.get-in-touch-btn span {
+  position: relative;
+  z-index: 1;
+}
+
+.get-in-touch-btn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 25px 60px rgba(0, 102, 204, 0.35);
+  background: linear-gradient(135deg, #0052a3 0%, #003d7a 100%);
+  border-color: #0052a3;
+}
+
+.get-in-touch-btn:hover::before {
+  left: 100%;
+}
+
+.get-in-touch-btn:hover::after {
+  width: 300px;
+  height: 300px;
+}
+
+.get-in-touch-btn:active {
+  transform: translateY(-2px);
+}
+
+.phone-icon-wrapper {
+  width: 110px;
+  height: 110px;
+  border: 3px solid #0066cc;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+  box-shadow: 0 15px 45px rgba(0, 102, 204, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+.phone-icon-wrapper::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg, transparent 30%, rgba(0, 102, 204, 0.1) 50%, transparent 70%);
+  transform: rotate(45deg);
+  animation: shine 3s infinite;
+}
+
+@keyframes shine {
+  0% {
+    transform: translateX(-100%) translateY(-100%) rotate(45deg);
+  }
+  100% {
+    transform: translateX(100%) translateY(100%) rotate(45deg);
+  }
+}
+
+.phone-icon-wrapper:hover {
+  background: linear-gradient(135deg, #1a1a1a 0%, #2a2a2a 100%);
+  transform: scale(1.15) rotate(-5deg);
+  border-color: #66b3ff;
+  box-shadow: 0 20px 60px rgba(0, 102, 204, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.15);
+}
+
+.phone-icon-wrapper svg {
+  position: relative;
+  z-index: 2;
+  transition: all 0.4s ease;
+}
+
+.phone-icon-wrapper:hover svg {
+  color: #0066cc;
+  filter: drop-shadow(0 2px 8px rgba(0, 102, 204, 0.3));
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .get-in-touch-section {
+    padding: 5rem 1.5rem 4rem;
+  }
+
+  .get-in-touch-btn {
+    padding: 1.2rem 3.5rem;
+    font-size: 1.05rem;
+    letter-spacing: 1.5px;
+  }
+
+  .phone-icon-wrapper {
+    width: 95px;
+    height: 95px;
+    border-width: 2.5px;
+  }
+}
+
+@media (max-width: 480px) {
+  .get-in-touch-section {
+    padding: 3.5rem 1rem;
+    gap: 2.5rem;
+  }
+
+  .get-in-touch-btn {
+    padding: 1rem 2rem;
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+  }
+
+  .phone-icon-wrapper {
+    width: 75px;
+    height: 75px;
+  }
+}

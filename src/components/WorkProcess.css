@@ -1,0 +1,278 @@
+.work-process-section {
+  padding: 8rem 2rem;
+  background: linear-gradient(180deg, #000000 0%, #0a0a0a 100%);
+  color: #ffffff;
+}
+
+.work-process-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.process-label {
+  display: inline-block;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 2.5px;
+  color: #66b3ff;
+  font-weight: 900;
+  margin-bottom: 1.5rem;
+  padding: 0.5rem 1rem;
+  background: rgba(0, 102, 204, 0.15);
+  border-radius: 20px;
+}
+
+.process-title {
+  font-size: clamp(2.5rem, 5vw, 3.8rem);
+  font-weight: 900;
+  line-height: 1.2;
+  margin-bottom: 2rem;
+  color: #ffffff;
+  letter-spacing: -1.5px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.process-divider {
+  width: 100px;
+  height: 5px;
+  background: linear-gradient(90deg, transparent 0%, #0066cc 50%, transparent 100%);
+  margin: 0 auto 4rem;
+  border-radius: 3px;
+  box-shadow: 0 4px 15px rgba(0, 102, 204, 0.2);
+}
+
+.process-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3.5rem;
+  margin-top: 5rem;
+  position: relative;
+}
+
+.process-step {
+  position: relative;
+  padding: 3.5rem 2.5rem 3rem;
+  background: linear-gradient(135deg, #0a0a0a 0%, #050505 100%);
+  border-radius: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.process-step:hover {
+  background: linear-gradient(135deg, #1a1a1a 0%, #0f0f0f 100%);
+  border-color: #0066cc;
+  box-shadow: 0 20px 50px rgba(0, 102, 204, 0.25);
+  transform: translateY(-8px);
+}
+
+.step-icon-box {
+  width: 110px;
+  height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1a1a1a 0%, #0a0a0a 100%);
+  border: 2.5px solid rgba(255, 255, 255, 0.1);
+  border-radius: 18px;
+  color: #ffffff;
+  margin-bottom: 2.5rem;
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  position: relative;
+}
+
+.process-step:hover .step-icon-box {
+  transform: scale(1.15);
+  background: linear-gradient(135deg, #0066cc 0%, #0052a3 100%);
+  border-color: #0066cc;
+  box-shadow: 0 15px 35px rgba(0, 102, 204, 0.3);
+}
+
+.process-step:hover .step-icon-box svg {
+  color: #ffffff;
+}
+
+.step-icon-box svg {
+  width: 60px;
+  height: 60px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: all 0.4s ease;
+  color: #ffffff;
+}
+
+.step-number-badge {
+  position: absolute;
+  top: -28px;
+  right: 20px;
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0066cc 0%, #0052a3 100%);
+  color: #ffffff;
+  font-weight: 900;
+  font-size: 2rem;
+  border-radius: 50%;
+  box-shadow: 0 12px 30px rgba(0, 102, 204, 0.35);
+  border: 3px solid #ffffff;
+  transition: all 0.4s ease;
+}
+
+.process-step:hover .step-number-badge {
+  transform: scale(1.12) rotate(5deg);
+  box-shadow: 0 18px 45px rgba(0, 102, 204, 0.4);
+}
+
+.step-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 1.2rem;
+  letter-spacing: -0.3px;
+}
+
+.step-description {
+  font-size: 0.95rem;
+  color: #999999;
+  line-height: 1.75;
+  margin: 0;
+  font-weight: 400;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .work-process-section {
+    padding: 6rem 2rem;
+  }
+
+  .process-steps {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2.5rem;
+  }
+
+  .process-title {
+    font-size: 2.8rem;
+  }
+
+  .step-icon-box {
+    width: 100px;
+    height: 100px;
+  }
+
+  .step-icon-box svg {
+    width: 54px;
+    height: 54px;
+  }
+}
+
+@media (max-width: 768px) {
+  .work-process-section {
+    padding: 5rem 1.5rem;
+  }
+
+  .process-steps {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .process-title {
+    font-size: 2.2rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .process-step {
+    padding: 2.5rem 2rem 2rem;
+  }
+
+  .step-icon-box {
+    width: 90px;
+    height: 90px;
+    margin-bottom: 2rem;
+  }
+
+  .step-icon-box svg {
+    width: 48px;
+    height: 48px;
+  }
+
+  .step-number-badge {
+    width: 62px;
+    height: 62px;
+    font-size: 1.6rem;
+    top: -22px;
+    right: 15px;
+  }
+
+  .step-title {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .work-process-section {
+    padding: 3rem 1rem;
+  }
+
+  .process-label {
+    font-size: 0.75rem;
+    letter-spacing: 1.5px;
+    margin-bottom: 1rem;
+  }
+
+  .process-title {
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+    letter-spacing: -0.5px;
+  }
+
+  .process-divider {
+    width: 60px;
+    height: 4px;
+    margin-bottom: 2rem;
+  }
+
+  .process-steps {
+    gap: 2rem;
+  }
+
+  .process-step {
+    padding: 2rem 1.5rem;
+  }
+
+  .step-icon-box {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 1.5rem;
+  }
+
+  .step-icon-box svg {
+    width: 42px;
+    height: 42px;
+  }
+
+  .step-number-badge {
+    width: 55px;
+    height: 55px;
+    font-size: 1.3rem;
+    top: -20px;
+  }
+
+  .step-title {
+    font-size: 1.15rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .step-description {
+    font-size: 0.85rem;
+    line-height: 1.6;
+  }
+}
